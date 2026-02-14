@@ -1,0 +1,15 @@
+# Сборка Maven
+target/
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Docker & OS
+.DS_Store
+*.log
